@@ -26,8 +26,8 @@ This page is reserved for previewing and testing Markdown formatting used in the
 
 ## Links
 
-- [[Live Portfolio](https://k-manoharan.github.io/portfolio/)](https://k-manoharan.github.io/portfolio/)
-- [[GitHub Repository](https://github.com/k-manoharan/portfolio)](https://github.com/k-manoharan/portfolio)
+- [[Live Portfolio](https://k-manoharan.github.io/portfolio/)]
+- [[GitHub Repository](https://github.com/k-manoharan/portfolio)]
 
 ## Code Example
 
